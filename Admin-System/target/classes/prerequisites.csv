@@ -1,0 +1,3 @@
+# subjectCode|prerequisiteCode   (one row per prerequisite; several rows = several prerequisites, ALL required)
+# INTENTIONALLY EMPTY: the design greys out IT-102 / IT-103 in examples but never states which subject
+# unlocks them, so no prerequisite is shipped. Add verified rows here (or via the catalog API) once confirmed.

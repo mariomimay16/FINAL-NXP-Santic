@@ -1,0 +1,55 @@
+# SIGMA subject catalog - transcribed ONLY from the Canva/Figma design screens (catalog boards, BSIT).
+# columns: code|description|programId|year|semester|truncatedInDesign(0/1)
+# truncated=1 means the design shows a cut-off name; the visible text is stored as-is and never completed.
+# Spelling is verbatim from the design (e.g. "Compentency").
+IT-100|Introduction to Computing|CCMS-BSIT|1|1|0
+IT-101|Computing Programming 1|CCMS-BSIT|1|1|0
+GEC1|Understanding the Self|CCMS-BSIT|1|1|0
+GEC2|Readings in Philippine History|CCMS-BSIT|1|1|0
+GEC3|Mathematics in the Modern World|CCMS-BSIT|1|1|0
+PATHFit 1|Movement of Compentency Training|CCMS-BSIT|1|1|0
+NSTP 1|CWTS/LTS/ROTC 1|CCMS-BSIT|1|1|0
+IT-102|Computer Programming 2|CCMS-BSIT|1|2|0
+IT-103|Data Structure and Algorithms|CCMS-BSIT|1|2|0
+IT-104|Discrete Mathematics|CCMS-BSIT|1|2|0
+GEC4|Purposive Communication|CCMS-BSIT|1|2|0
+GEC5|Art Appreciation|CCMS-BSIT|1|2|0
+GE ELEC 7|Environmental Science|CCMS-BSIT|1|2|0
+PATHFit 2|Exercise-based Fitness Activities|CCMS-BSIT|1|2|0
+NSTP 2|CWTS/LTS/ROTC 2|CCMS-BSIT|1|2|0
+IT-105|Application Development and Emerg|CCMS-BSIT|2|1|1
+IT-106|Information Management|CCMS-BSIT|2|1|0
+IT-107|Introduction to Human Computer|CCMS-BSIT|2|1|1
+IT-108|Operating Systems|CCMS-BSIT|2|1|0
+GEC6|Science, Technology and Society|CCMS-BSIT|2|1|0
+GE ELEC 5|The Entrepreneurial Mind|CCMS-BSIT|2|1|0
+GEC7|Etika|CCMS-BSIT|2|1|0
+PATHFit 3|Dance, Sports, Martial Arts, Gro|CCMS-BSIT|2|1|1
+IT-109|Fundamentals of Data Systems|CCMS-BSIT|2|2|0
+IT-110|Computer Architecture and Robotics|CCMS-BSIT|2|2|0
+IT-111|Integrative Programming and Tech. 1|CCMS-BSIT|2|2|0
+IT-112|Mobile Applications|CCMS-BSIT|2|2|0
+IT-113|Information Assurance and Security 1|CCMS-BSIT|2|2|0
+GEC8|Contemporary World|CCMS-BSIT|2|2|0
+GE ELEC 6|Reading Visual Arts|CCMS-BSIT|2|2|0
+PATHFit 4|Menu of Dance, Sports, Martial A|CCMS-BSIT|2|2|1
+IT-114|Quantitative Methods (Modeling and|CCMS-BSIT|3|1|1
+IT-115|Networking 1|CCMS-BSIT|3|1|0
+IT-116|Systems Analysis and Design|CCMS-BSIT|3|1|0
+IT-117|Systems Administration and Maintenan|CCMS-BSIT|3|1|1
+IT-118|Internet of Things|CCMS-BSIT|3|1|0
+IT-119|Data Scalability and Analytics|CCMS-BSIT|3|1|0
+GEC9|Ang Buhay at mga Akda ni Rizal|CCMS-BSIT|3|1|0
+IT-120|Networking 2|CCMS-BSIT|3|2|0
+IT-121|Capstone Project and Research 1|CCMS-BSIT|3|2|0
+IT-122|Systems Integration and Architecture|CCMS-BSIT|3|2|0
+IT-123|Information Assurance and Security 2|CCMS-BSIT|3|2|0
+ITELECT 001|IT Elective 1*|CCMS-BSIT|3|2|0
+ITELECT 002|IT Elective 2*|CCMS-BSIT|3|2|0
+IT-124|Social and Professional Issues in Com|CCMS-BSIT|4|1|1
+IT-125|Capstone Project and Research 2|CCMS-BSIT|4|1|0
+IT-126|Cyber Security Principle|CCMS-BSIT|4|1|0
+IT-127|Global Professional Practice|CCMS-BSIT|4|1|0
+ITELECT 003|IT Elective 3*|CCMS-BSIT|4|1|0
+ITELECT 004|IT Elective 4*|CCMS-BSIT|4|1|0
+IT-128|Practicum for Information Technology|CCMS-BSIT|4|2|0

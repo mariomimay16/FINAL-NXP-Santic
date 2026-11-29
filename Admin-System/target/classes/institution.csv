@@ -1,0 +1,77 @@
+# Institution hierarchy. Source: the campus / college / program list supplied by the project owner (replaces the
+# truncated labels visible in the prototype screens).
+# C|campus
+# CD|campus|department
+# D|departmentCode|departmentFullName
+# P|programId|departmentCode|fullProgramName   (a program with majors is listed once per major, as "... Major in <major>")
+C|Main Campus
+C|Abano Campus
+C|Mercedes Campus
+C|Labo Campus
+C|Jose Panganiban Campus
+C|Entienza Campus
+CD|Main Campus|CAS
+CD|Main Campus|CBPA
+CD|Main Campus|COENG
+CD|Main Campus|CCMS
+CD|Abano Campus|COED
+CD|Mercedes Campus|CFAST
+CD|Labo Campus|CANR
+CD|Jose Panganiban Campus|COTT
+CD|Entienza Campus|ENTIENZA
+D|CAS|College of Arts and Science
+D|CBPA|College of Business and Public Administration
+D|COENG|College of Engineering
+D|CCMS|College of Computing and Multimedia Studies
+D|COED|College of Education
+D|CFAST|College of Fisheries, Aquatic Sciences, & Technology
+D|CANR|College of Agriculture and Natural Resources
+D|COTT|College of Trades and Technology
+D|ENTIENZA|College of Entienza
+P|CAS-DEVCOM|CAS|Bachelor of Science in Development Communication
+P|CAS-APPLIED-MATH|CAS|Bachelor of Science in Applied Mathematics
+P|CAS-BIOLOGY|CAS|Bachelor of Science in Biology
+P|CAS-PSYCHOLOGY|CAS|Bachelor of Science in Psychology
+P|CAS-BA-ENGLISH|CAS|Bachelor of Arts in English Language Studies
+P|CAS-BA-HISTORY|CAS|Bachelor of Arts in History
+P|CAS-BA-SOCIOLOGY|CAS|Bachelor of Arts in Sociology
+P|CBPA-PUBLIC-ADMIN|CBPA|Bachelor of Public Administration
+P|CBPA-HOSPITALITY|CBPA|Bachelor of Science in Hospitality Management
+P|CBPA-ACCOUNTANCY|CBPA|Bachelor of Science in Accountancy
+P|CBPA-OFFICE-ADMIN|CBPA|Bachelor of Science in Office Administration
+P|CBPA-ENTREP|CBPA|Bachelor of Science in Entrepreneurship
+P|CBPA-BA-ECON|CBPA|Bachelor of Science in Business Administration Major in Business Economics
+P|CBPA-BA-MKT|CBPA|Bachelor of Science in Business Administration Major in Marketing Management
+P|CBPA-BA-HRM|CBPA|Bachelor of Science in Business Administration Major in Human Resource Management
+P|CBPA-BA-FIN|CBPA|Bachelor of Science in Business Administration Major in Financial Management
+P|COENG-CIVIL|COENG|Bachelor of Science in Civil Engineering
+P|COENG-ELECTRICAL|COENG|Bachelor of Science in Electrical Engineering
+P|COENG-MECHANICAL|COENG|Bachelor of Science in Mechanical Engineering
+P|CCMS-BSIT|CCMS|Bachelor of Science in Information Technology
+P|CCMS-BSIS|CCMS|Bachelor of Science in Information Systems
+P|COED-SEC-ENGLISH|COED|Bachelor of Secondary Education Major in English
+P|COED-SEC-FILIPINO|COED|Bachelor of Secondary Education Major in Filipino
+P|COED-SEC-MATH|COED|Bachelor of Secondary Education Major in Mathematics
+P|COED-SEC-SCIENCE|COED|Bachelor of Secondary Education Major in Science
+P|COED-SEC-SOCSTUD|COED|Bachelor of Secondary Education Major in Social Studies
+P|COED-ELEMENTARY|COED|Bachelor of Elementary Education
+P|COED-TLE|COED|Bachelor of Technology and Livelihood Education
+P|COED-PE|COED|Bachelor of Physical Education
+P|CFAST-FISHERIES|CFAST|Bachelor of Science in Fisheries
+P|CANR-AGRI-CROP|CANR|Bachelor of Science in Agriculture Major in Crop Science
+P|CANR-AGRI-ANIMAL|CANR|Bachelor of Science in Agriculture Major in Animal Science
+P|CANR-ENVIRONMENTAL|CANR|Bachelor of Science in Environmental Science
+P|CANR-AGRI-BIOSYS|CANR|Bachelor of Science in Agricultural and Biosystems Engineering
+P|CANR-AGRI-TECH|CANR|Bachelor of Agricultural Technology
+P|COTT-TV-GARMENT|COTT|Bachelor of Technical-Vocational Teacher Education Major in Garments and Fashion Design
+P|COTT-TV-FOOD|COTT|Bachelor of Technical-Vocational Teacher Education Major in Food and Service Management
+P|COTT-TV-AUTO|COTT|Bachelor of Technical-Vocational Teacher Education Major in Automotive Technology
+P|COTT-TV-ELEC|COTT|Bachelor of Technical-Vocational Teacher Education Major in Electrical Technology
+P|COTT-IT-AUTO|COTT|Bachelor of Science in Industrial Technology Major in Automotive Technology
+P|COTT-IT-ELEC|COTT|Bachelor of Science in Industrial Technology Major in Electrical Technology
+P|COTT-IT-COMP|COTT|Bachelor of Science in Industrial Technology Major in Computer Technology
+P|COTT-IT-ELECTRONICS|COTT|Bachelor of Science in Industrial Technology Major in Electronics Technology
+P|ENTIENZA-SEC-ENGLISH|ENTIENZA|Bachelor of Secondary Education Major in English
+P|ENTIENZA-SEC-MATH|ENTIENZA|Bachelor of Secondary Education Major in Mathematics
+P|ENTIENZA-ELEMENTARY|ENTIENZA|Bachelor of Elementary Education
+P|ENTIENZA-ENTREP|ENTIENZA|Bachelor of Science in Entrepreneurship
